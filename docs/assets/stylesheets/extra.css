@@ -164,6 +164,10 @@
   text-transform: uppercase;
 }
 
+.home-hero .eyebrow {
+  font-size: 0.95rem;
+}
+
 .md-typeset .home-hero h1 {
   max-width: 780px;
   margin: 0.5rem 0 1rem;

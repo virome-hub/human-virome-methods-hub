@@ -17,6 +17,7 @@ theme:
     - navigation.instant
     - search.suggest
     - content.code.copy
+    - toc.integrate
 nav:
   - Home: index.md
   - Methods:

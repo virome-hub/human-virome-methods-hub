@@ -1,8 +1,8 @@
 <section class="home-hero">
   <div class="hero-copy">
-    <p class="eyebrow">Evidence-linked guidance for human viral metagenomics</p>
-    <h1>Choose virome methods with the evidence in view.</h1>
-    <p class="hero-lede">Compare what methods detect, where they fit, and what their outputs can—and cannot—support across human virome studies.</p>
+    <p class="eyebrow">Guide to Human viral metagenomics</p>
+    <h1><strong>Human Viral Metagenomics</strong></h1>
+    <p class="hero-lede"><strong>Current Capabilities, Methodological Gaps, and Emerging Innovations</strong></p>
     <div class="hero-actions">
       <a class="button button-primary" href="methods/">Explore computational methods</a>
       <a class="button button-secondary" href="decision-guides/">Find a workflow starting point</a>
